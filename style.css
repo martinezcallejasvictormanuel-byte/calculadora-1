@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(imagenes/fondo.jpg) no-repeat center center/cover;
+}
+
+.calculadora{
+    width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(11, 8, 18, 0.9);
+    box-shadow: 0 0 30px rgba(0,255,128,0.6);
+    backdrop-filter: blur(8px);
+}
+
+.pantalla{
+    width: 100%;
+    height: 80px;
+    border: none;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: right;
+    padding: 15px;
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+    background: #1e1e3f;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+.botones{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+
+button{
+    height: 65px;
+    border: none;
+    border-radius: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    background: #29293d;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    background: #40405c;
+    box-shadow: 0 0 15px rgba(0,255,255,0.5);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+.operador{
+    background: #ff6b00;
+}
+
+.operador:hover{
+    background: #ff8c33;
+}
+
+.limpiar{
+    background: #e53935;
+}
+
+.limpiar:hover{
+    background: #ff5a5a;
+}
+
+.borrar{
+    background: #2196f3;
+}
+
+.borrar:hover{
+    background: #42a5f5;
+}
+
+.igual{
+    grid-column: span 2;
+    background: #00c853;
+}
+
+.igual:hover{
+    background: #00e676;
+}
